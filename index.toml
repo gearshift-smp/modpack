@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-essentials.pw.toml"
-hash = "cbb8a5972c522d3e43288b787ec5427b1d182b41f55ddcc88676fba283e3eb6e"
+hash = "ed2c987edef80404213abdba45b78e0af7d5d1e1ce73b160e7216b735199f877"
 metafile = true
 
 [[files]]
