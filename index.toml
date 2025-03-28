@@ -35,11 +35,6 @@ hash = "f98bb58144f3b207bc5ebc99d898e1c2557924e27f403e670f491f5ec7d72863"
 metafile = true
 
 [[files]]
-file = "mods/endertanks.pw.toml"
-hash = "4d0c7d66d58af303d318ba280167e0b46965ba73a901e67c01f40462f3003536"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "867a029a8bed75bea2fb02e5186730db46ec01f970d0bdb266c6897074c16177"
 metafile = true
