@@ -26,12 +26,12 @@ metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "22cbffc716babfbb34155fcfd8cfc6ffb94efd67a67607e6d1ef9b02f7484fe2"
+hash = "a4c8371232d9f542b180c7bd7e30d84b9e958b97b24af5dde0759ab8e511fb8e"
 metafile = true
 
 [[files]]
 file = "mods/emi.pw.toml"
-hash = "f98bb58144f3b207bc5ebc99d898e1c2557924e27f403e670f491f5ec7d72863"
+hash = "7f22959445f6830022e0dd5e71fb60298648cbc208977061f332f39f468f6fd9"
 metafile = true
 
 [[files]]
@@ -51,12 +51,12 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
-hash = "c5d51f397348dc028c1aa009d93175bf760e1df20331d27cd84cee1f76e4928a"
+hash = "89adfa2645f5a89f9b698e56c231c73d8a991a9b1b83c7c59e6a6ba426268ee2"
 metafile = true
 
 [[files]]
 file = "mods/ftb-chunks-forge.pw.toml"
-hash = "6c5946729c1d35cabc554febb99b4b10ef38800b47fbfe773834d65ee795ff72"
+hash = "5b2c4ba00fa2b248ffbfd5c1763bd2e2a5f0a0dae7ae60a341c031b780a3bbb5"
 metafile = true
 
 [[files]]
@@ -66,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-library-forge.pw.toml"
-hash = "562ef3eeb11586df98bfcef645f4fd99beeb25c75543c6f60834203aa81eaadb"
+hash = "dffd72507535895395a298e09cd0b8848ef6890647f40b49c890c2209df513af"
 metafile = true
 
 [[files]]
@@ -86,7 +86,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "298501d10980ed74135b92bb0ce3aea2008094c682176cdcf9e6274c03690407"
+hash = "652900870d343dda5683456934ca76bf176ea54da73d9883d8a13c9b3cae2fac"
 metafile = true
 
 [[files]]
@@ -106,7 +106,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "54027603401c42860c29864e4e5e8639516743d2f3d17e51153fd841ffd58f5c"
+hash = "28cd260c71c34d01f59ea210af1031e94d98b4d6bd72d5a153955ce754c9a76f"
 metafile = true
 
 [[files]]
@@ -116,7 +116,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "d79c6acf7b4646175124345daae6f3fd000e362bb89724e5b8ed1b5b1e18b6f1"
+hash = "cefbe2d411ec38d3007c59d14e0a46cdce41cc82192681523a2cafe1519fdb64"
 metafile = true
 
 [[files]]
@@ -171,10 +171,10 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "1f16e313b26943798db29ff44ada73cc4a519c0dedd623fa11789d396fcf21b0"
+hash = "b43318b2f01545a4a41e864b3206fa85078fcf87e4ccffd673a18e6bc4a59dcd"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "17ffede678924aa27782eb98ea984220e3973f2b78d581b417b8471f1a3168b0"
+hash = "16cd4f5afbf70ff2afaab0aaaa21345e04d0c8a3b6fa7bc1fe9da1ab77d3b81d"
 metafile = true

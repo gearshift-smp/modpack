@@ -1,13 +1,13 @@
 name = "Moonlight Lib"
-filename = "moonlight-1.21-2.17.37-neoforge.jar"
+filename = "moonlight-1.21-2.18.0-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/twkfQtEc/versions/5y6wZAFs/moonlight-1.21-2.17.37-neoforge.jar"
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/GLCjeecZ/moonlight-1.21-2.18.0-neoforge.jar"
 hash-format = "sha512"
-hash = "894c7679fb6ff3409642306bcd430e45a53dbd6d4c6705e0db9c6a905295489b25aa1a2ba9f89488d7cb15e878a1e1287929bbe2eee5a7db1177ca73181bcb7e"
+hash = "2d744782990c66cedf7d93fd5975a39ddadb455c91959df35c513f3e016f4cfcf1182c80864499c5c1c36df2abfc1ee8c13e4c9696af4f009a5356d1d0446a26"
 
 [update]
 [update.modrinth]
 mod-id = "twkfQtEc"
-version = "5y6wZAFs"
+version = "GLCjeecZ"
