@@ -35,6 +35,11 @@ hash = "7f22959445f6830022e0dd5e71fb60298648cbc208977061f332f39f468f6fd9"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "152efe4b967c6908496bf158c5cbf16a09a768d283f855193d783e8f9ba49387"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "867a029a8bed75bea2fb02e5186730db46ec01f970d0bdb266c6897074c16177"
 metafile = true
