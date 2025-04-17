@@ -55,13 +55,43 @@ hash = "ea336d25c3e21ef168aec20e1ea470c96949ad29632646ee8e8ab0d74b4bbfc9"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "8fde54624913d86f1176cd1086fa485f1a872573dac144347c57cab76596b715"
+metafile = true
+
+[[files]]
+file = "mods/create-curios-jetpack.pw.toml"
+hash = "bbab979ad6cdd4db63984a008e419ed3d9632783701c45d4abc6bf9d03840887"
+metafile = true
+
+[[files]]
 file = "mods/create-deep-dark.pw.toml"
-hash = "a1eb601a7bc938dffebb6716e393ceee39c0373886da96d324e4940e595f985d"
+hash = "c40e9a30bcd7bc7706166a20ce3009579e257840885509510e4a7ae3d82f6218"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "343a1249a533053cf13d697ee74ccc56138af1c7be5c8736baf3d0d2ad899224"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "0315801588f9ea4cbd62e8b9702e2e27e423e700039f3192a89af7826fc4b569"
 metafile = true
 
 [[files]]
 file = "mods/create-ironworks.pw.toml"
-hash = "57840db30a4dcd8a6ab90946ebc28969baf4c1e6d37307e2043f6cba6982d90d"
+hash = "a96f3465fe30d2ab8e1c7843bfd665a4a7682bc2caac344346fde33fddf5af37"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-additions.pw.toml"
+hash = "8f0ec11c9e4e341a697cadce61f6ca433e15c9ab1cd7798d68cd599473cc598d"
+metafile = true
+
+[[files]]
+file = "mods/create-trading-floor.pw.toml"
+hash = "3d73dc55a06a6e6f7135d7d232bab5a1cbefde138a145a1f4b5eeae4eebd30b9"
 metafile = true
 
 [[files]]
@@ -70,13 +100,28 @@ hash = "a4c8371232d9f542b180c7bd7e30d84b9e958b97b24af5dde0759ab8e511fb8e"
 metafile = true
 
 [[files]]
+file = "mods/curios.pw.toml"
+hash = "1e2db95b596dc6b01af99b03e018a3a8280639bf4e8dfc8ba0b19f471f58f8bf"
+metafile = true
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "9f511e824978b45d8d90244e921dafcbb9bc01d1e4aced66afac71740ffa5ff6"
+metafile = true
+
+[[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "4485332b8ff7be999cc4142ecad55763acdb587df69f748170bf5644f72d5729"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
-hash = "7f22959445f6830022e0dd5e71fb60298648cbc208977061f332f39f468f6fd9"
+hash = "d3c9b48d7caa2ed964e5d1a4dab1da5655c63f0a7e4a59231c4369be7ffc30e1"
 metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
-hash = "152efe4b967c6908496bf158c5cbf16a09a768d283f855193d783e8f9ba49387"
+hash = "c088ee3e0b1219adb637caeea4b6a16beec6234c03abfb4e01c8aaec6741b57c"
 metafile = true
 
 [[files]]
@@ -125,6 +170,10 @@ hash = "c34ad41e351235b1ca8e026e9fba9b3ee01c42e4933b060f0c870aac3014403a"
 metafile = true
 
 [[files]]
+file = "mods/invisible_itemframes_tweaks-1.0.1-neoforge-1.21.1.jar"
+hash = "d2bac9a9c9abb80bb5ce00dd0a4580bf24eb853f3df1c4d6199aa0c34cc5ad6f"
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "c3c06a4839ecfd4717686f7394396a4fc66b7a2e8eabbdd51f23ab2a1099cc1e"
 metafile = true
@@ -161,7 +210,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "cefbe2d411ec38d3007c59d14e0a46cdce41cc82192681523a2cafe1519fdb64"
+hash = "32132e1480d1a62a8709c107779fd335cd0d3e03e1a2be9e0e9bfb0e2a02ee5f"
 metafile = true
 
 [[files]]
@@ -172,6 +221,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "35ecf5a8ecf2d7b1a2b79f5d24a093e21d23f12486dcd71689894758d2fbe832"
 metafile = true
 
 [[files]]
@@ -191,7 +245,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "ef6992d15308d88e45074e082dc0552c61d494dc583a9b8520edba4bf1af94b6"
+hash = "3915b768d89ec43e7b4b250a361dd2c8326b0d56c7fe73656ee955653ee573f9"
 metafile = true
 
 [[files]]
@@ -201,20 +255,25 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "347cac2ed12c9bc0561b6a59eeb4c121b10e5f3f71d54e9bf8d1343af57ef5b8"
+hash = "0281ed9713f3141bdac363056a791845510e14761ea65b4b2813cf96d664b20a"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "a122640a4332366ca18ba14457dab9bba90e850c669e8e41270917ad0585756a"
+hash = "554254fbc9d95b93cb5f5677e42d8728f6a501de895e794a5909a995618ef2af"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "b43318b2f01545a4a41e864b3206fa85078fcf87e4ccffd673a18e6bc4a59dcd"
+hash = "fbac9663eb9bbd453339ebdb5e228b3dcfe1ea6e27ac49735271ffac9c2a1f60"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "16cd4f5afbf70ff2afaab0aaaa21345e04d0c8a3b6fa7bc1fe9da1ab77d3b81d"
+hash = "90956e69d35ea7658d5a674b68662f51b09ba11596877170e5c01b2aaa3dcd49"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "fcc4e00f37493f6292af7fbef7be6ea27e1a0cb4185d010e17db67e4ac61da15"
 metafile = true

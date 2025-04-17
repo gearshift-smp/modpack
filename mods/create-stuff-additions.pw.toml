@@ -1,0 +1,13 @@
+name = "Create Stuff & Additions"
+filename = "create-stuff-additions1.21.1_v2.1.0d.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aq9qUUQG/versions/4Jlf00U0/create-stuff-additions1.21.1_v2.1.0d.jar"
+hash-format = "sha512"
+hash = "88cfa7c49020b9f85052394e884803a3aad51becbb13c34f545a67e692e3437d0098dd8a31b03622bac86016b01ee35147444e66d9e9ae6f68180402ecbf2589"
+
+[update]
+[update.modrinth]
+mod-id = "aq9qUUQG"
+version = "4Jlf00U0"

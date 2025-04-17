@@ -1,13 +1,13 @@
 name = "Create: Ironworks [Forge/Fabric/NeoForge]"
-filename = "create_ironworks-3.7.0-neoforge-1.21.1.jar"
+filename = "create_ironworks-3.8.0-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/FZb6dmQf/versions/4YZNEr0d/create_ironworks-3.7.0-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/FZb6dmQf/versions/Zx3crFwD/create_ironworks-3.8.0-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "88f52291699715c45e01c53b4c312dde346f5a8c93ed2788a9dc47314e3f2f55bcc4c40cd2304ae18542cba48c27ce85658335494f57c8f8d9b080c29d265d94"
+hash = "7333b581515fcffc03a26d60a4018da7b9ff19b8334414f8d8301f363dba86f3e59b3ba85ab1e43b94338ea7960128beda5be83ddfcf4908871fcab6edaf34a0"
 
 [update]
 [update.modrinth]
 mod-id = "FZb6dmQf"
-version = "4YZNEr0d"
+version = "Zx3crFwD"
