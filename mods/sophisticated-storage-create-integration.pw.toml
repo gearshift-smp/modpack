@@ -1,0 +1,13 @@
+name = "Sophisticated Storage Create Integration"
+filename = "sophisticatedstoragecreateintegration-1.21.1-0.1.9.29.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MJ0hdevs/versions/rjq8XieA/sophisticatedstoragecreateintegration-1.21.1-0.1.9.29.jar"
+hash-format = "sha512"
+hash = "241c3b59627869f2dacb2cd20c909f259e0de5140a9171f91480673170ab4d87c8897a0bb446d88b0c50e46f50d5a25096494d43f5241d4eb3a8c0529d5dd250"
+
+[update]
+[update.modrinth]
+mod-id = "MJ0hdevs"
+version = "rjq8XieA"

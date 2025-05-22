@@ -1,13 +1,13 @@
 name = "Create: Trading floor"
-filename = "trading_floor-3.0.4.jar"
+filename = "trading_floor-3.0.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WROfLLvn/versions/Lgjcamik/trading_floor-3.0.4.jar"
+url = "https://cdn.modrinth.com/data/WROfLLvn/versions/WeGm5Ymd/trading_floor-3.0.8.jar"
 hash-format = "sha512"
-hash = "cd713bd7bc317f1323d3094a468c1b35ee5e81a9fa00ac8a2bdb1269655f4cae4fc90a87f48e13c2d46097027bc17b5147bd5423689105d4f037a1887a293499"
+hash = "b89cb7c485655542ab0805d571baee6dc53c2d5eea75b92ac9f17d78776f89ffd31e157dc6131dd226564d3c6245989ef48d2f18c829edb8c3360a357ffc75ed"
 
 [update]
 [update.modrinth]
 mod-id = "WROfLLvn"
-version = "Lgjcamik"
+version = "WeGm5Ymd"

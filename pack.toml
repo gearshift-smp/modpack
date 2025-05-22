@@ -1,13 +1,13 @@
 name = "GearShift SMP"
 author = "DavidDGTNT"
-version = "1.2.0"
+version = "1.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3686872849266901ddcbd5d0ddcd97887da2e6823842e9d26cf2e9956d7f7b65"
+hash = "0fbcaefa41ebf21c2bd86172c9cc830ac53561353db1d572975c419044ced70a"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.141"
+neoforge = "21.1.172"
