@@ -225,6 +225,10 @@ hash = "38d1ce888e383fb1bd1d3648d0ee26b643a697d3ac91e7fdb144cad3f9f55748"
 metafile = true
 
 [[files]]
+file = "mods/gearshiftadditions-1.0.0-SNAPSHOT.jar"
+hash = "cc7ef239803f2467915e13cecebe3682fd1c211a54a1030dc82adf10663ba491"
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "548cf9b25748105c70af57d4f169f4f8ea9c47c1ec6ec9cae9cbe264bdf31754"
 metafile = true
