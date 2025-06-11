@@ -65,6 +65,11 @@ hash = "75181b55e0407d1fca1e2f346c6501f919f5109545990ddfb66db9cd1b771f8a"
 metafile = true
 
 [[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "c658c2a1c3c7d7bde6bdf0c97b5025b8c92734e46cc1af1c79be24a29242296e"
+metafile = true
+
+[[files]]
 file = "mods/create-better-villagers.pw.toml"
 hash = "48a540eb4711dd6cca751e0fe647c983d942e6cdabeb80ba625a497d32db0e3f"
 metafile = true
